@@ -163,3 +163,10 @@ h3{font-size:1.02rem;line-height:1.3;text-transform:uppercase;letter-spacing:.02
   .rev-row{grid-template-columns:1fr}
 }
 @media (max-width:560px){.tiles{grid-template-columns:1fr}.site-nav{background:#0b0c10}}
+
+.work{display:grid;grid-template-columns:1.3fr .8fr 1fr;gap:1rem;margin-top:1.5rem;align-items:end}
+.work figure{margin:0}.work img{width:100%;height:clamp(280px,34vw,460px);object-fit:cover;border-radius:18px}
+.work figcaption{color:var(--muted);font-size:.9rem;padding-top:.5rem}
+.work-note{border:1px dashed var(--line);border-radius:18px;padding:1.5rem;color:var(--muted);align-self:stretch;display:flex;align-items:center}
+.work-note a{color:var(--fg)}
+@media (max-width:760px){.work{grid-template-columns:1fr 1fr}.work-note{grid-column:1/-1}}

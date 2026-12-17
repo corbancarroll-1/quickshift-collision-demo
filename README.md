@@ -12,7 +12,7 @@ Demo website concept for **Quickshift Collision & Performance**, 40211 Industria
 Night garage: Michroma + Red Hat Text, near-black, candy red, chrome buttons, a car outline that draws itself on load.
 
 ## Photos
-None yet (Chrome went offline). Before/after and hero car are `PHOTO SLOT`s; pull from the Instagram with the owner's OK.
+Two truck photos from the public Google Maps listing. Before/after collision shots still to add from their Instagram with the owner's OK.
 
 ## To confirm (marked * on the site)
 - Insurance carriers / DRP programs; what "performance" work they offer.
